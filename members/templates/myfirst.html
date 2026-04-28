@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Members</title>
+</head>
+<body>
+
+<h1>Members</h1>
+
+{% if mymembers %}
+    <ul>
+        {% for x in mymembers %}
+            <li>{{ x.firstname }} {{ x.lastname }}</li>
+        {% endfor %}
+    </ul>
+{% else %}
+    <p>No members found.</p>
+{% endif %}
+
+</body>
+</html>
